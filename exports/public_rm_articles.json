@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-11-21T06:14:12Z",
+  "run_at_utc": "2026-11-26T12:17:54Z",
   "automation_id": "rm-trend-radar-lp-reflection",
   "source_repo": "rm-trend-radar",
   "articles": [
@@ -1659,6 +1659,15 @@
       "source_name": "RoomPriceGenie",
       "published_date": "2026-11-09",
       "url": "https://roompricegenie.com/hotel-automation-tasks-to-automate/"
+    },
+    {
+      "public_category": "pricing_optimization",
+      "public_category_label": "料金設定・価格最適化",
+      "title_ja": "2027年に向けたホテルの16の価格戦略を点検する",
+      "summary_ja": "AI経由の予約や販売コストの変化を踏まえ、ホテルの価格戦略を見直す記事。客室料金だけでなく予約ごとの利益や運用の検証も含め、自施設の販売方針を考える入口になります。",
+      "source_name": "Revfine",
+      "published_date": "2026-11-01",
+      "url": "https://www.revfine.com/pricing-strategies-hotel-industry/"
     }
   ]
 }
