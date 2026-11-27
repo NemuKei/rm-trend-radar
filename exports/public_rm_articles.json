@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-11-26T12:17:54Z",
+  "run_at_utc": "2026-11-27T06:07:15Z",
   "automation_id": "rm-trend-radar-lp-reflection",
   "source_repo": "rm-trend-radar",
   "articles": [
@@ -1668,6 +1668,15 @@
       "source_name": "Revfine",
       "published_date": "2026-11-01",
       "url": "https://www.revfine.com/pricing-strategies-hotel-industry/"
+    },
+    {
+      "public_category": "organization_process",
+      "public_category_label": "組織・業務プロセス",
+      "title_ja": "ホテルの予算・予測更新を、作表作業から判断につなげるには",
+      "summary_ja": "IDeaSがHyattの担当者の講演をもとに、ホテルの予算編成と予測更新の業務を考える記事。自社製品の導入事例を含み、部門間で数値を共有し、計画を判断に使うための課題を紹介しています。",
+      "source_name": "IDeaS",
+      "published_date": "2026-11-24",
+      "url": "https://ideas.com/rethinking-the-budgeting-and-planning-process/"
     }
   ]
 }
