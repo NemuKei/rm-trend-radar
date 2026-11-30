@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-11-27T06:07:15Z",
+  "run_at_utc": "2026-11-30T06:06:53Z",
   "automation_id": "rm-trend-radar-lp-reflection",
   "source_repo": "rm-trend-radar",
   "articles": [
@@ -1677,6 +1677,15 @@
       "source_name": "IDeaS",
       "published_date": "2026-11-24",
       "url": "https://ideas.com/rethinking-the-budgeting-and-planning-process/"
+    },
+    {
+      "public_category": "revenue_metrics_owner_view",
+      "public_category_label": "収益指標・オーナー視点",
+      "title_ja": "南欧の独立系ホテル、値上げと稼働の関係を2026年夏の実績で読む",
+      "summary_ja": "Amenitizが南欧4か国の独立系宿泊施設データを基に、料金・稼働・RevPARの動きを紹介する寄稿記事。地域ごとの違いを踏まえて翌夏の価格判断を考える資料で、日本市場への適用には前提の確認が必要です。",
+      "source_name": "Revfine",
+      "published_date": "2026-11-25",
+      "url": "https://www.revfine.com/southern-europes-independent-hotels-charge-more-as-spain-leads-growth/"
     }
   ]
 }
