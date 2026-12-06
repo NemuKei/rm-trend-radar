@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-12-03T06:27:07Z",
+  "run_at_utc": "2026-12-06T06:16:18Z",
   "automation_id": "rm-trend-radar-lp-reflection",
   "source_repo": "rm-trend-radar",
   "articles": [
@@ -1686,6 +1686,24 @@
       "source_name": "Revfine",
       "published_date": "2026-11-25",
       "url": "https://www.revfine.com/southern-europes-independent-hotels-charge-more-as-spain-leads-growth/"
+    },
+    {
+      "public_category": "forecast_occupancy_controls",
+      "public_category_label": "需要予測・稼働・宿泊制限",
+      "title_ja": "ホテルの最低泊数制限をいつ設定し、いつ解除するか",
+      "summary_ja": "RoomPriceGenieが最低泊数制限の設定と見直しを解説。需要が想定を下回ったときの解除判断に焦点を当て、予約を妨げる制限を残さないための運用を考える記事です。",
+      "source_name": "RoomPriceGenie",
+      "published_date": "2026-12-03",
+      "url": "https://roompricegenie.com/minimum-stay-strategy-hotels/"
+    },
+    {
+      "public_category": "pricing_optimization",
+      "public_category_label": "料金設定・価格最適化",
+      "title_ja": "競合料金比較を見直す：部屋タイプと販売条件の違いをどう読むか",
+      "summary_ja": "Hotel Speakの寄稿記事。競合の代表料金だけでは見えにくい部屋タイプや取消条件の違いに着目し、価格比較を自館の需要判断に生かす視点を紹介します。",
+      "source_name": "Hotel Speak",
+      "published_date": "2026-12-03",
+      "url": "https://www.hotelspeak.com/2026/12/revisiting-rate-shopping-why-following-competitors-can-cost-you-revenue/"
     }
   ]
 }
