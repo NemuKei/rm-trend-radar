@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-12-12T06:09:29Z",
+  "run_at_utc": "2026-12-15T06:14:10Z",
   "automation_id": "rm-trend-radar-lp-reflection",
   "source_repo": "rm-trend-radar",
   "articles": [
@@ -1704,6 +1704,24 @@
       "source_name": "Hotel Speak",
       "published_date": "2026-12-03",
       "url": "https://www.hotelspeak.com/2026/12/revisiting-rate-shopping-why-following-competitors-can-cost-you-revenue/"
+    },
+    {
+      "public_category": "pricing_optimization",
+      "public_category_label": "料金設定・価格最適化",
+      "title_ja": "固定の季節別料金だけでは捉えきれないホテル需要の変化",
+      "summary_ja": "15ホテルの予約データをもとに、季節別の固定料金を見直す視点を紹介する記事。宿泊日ごとの需要や予約件数と室泊数の違いを、料金判断にどう生かすかを扱います。",
+      "source_name": "Revfine",
+      "published_date": "2026-12-11",
+      "url": "https://www.revfine.com/why-fixed-rate-calendars-fall-short-in-hotel-revenue-management/"
+    },
+    {
+      "public_category": "organization_process",
+      "public_category_label": "組織・業務プロセス",
+      "title_ja": "ホテルRMの定石を見直す：例外を設けるべき場面とは",
+      "summary_ja": "早期割引や満室目標など、ホテルRMで定石とされる判断を問い直す記事。需要、予約の価値、運営上のリスクに応じて、慣行に例外を設ける視点を紹介しています。",
+      "source_name": "RoomPriceGenie",
+      "published_date": "2026-12-07",
+      "url": "https://roompricegenie.com/hotel-revenue-management-rules-to-break/"
     }
   ]
 }
