@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-12-18T06:12:35Z",
+  "run_at_utc": "2026-12-21T06:11:40Z",
   "automation_id": "rm-trend-radar-lp-reflection",
   "source_repo": "rm-trend-radar",
   "articles": [
@@ -1740,6 +1740,15 @@
       "source_name": "RoomPriceGenie",
       "published_date": "2026-12-16",
       "url": "https://roompricegenie.com/hotel-pricing-habits-2026/"
+    },
+    {
+      "public_category": "forecast_occupancy_controls",
+      "public_category_label": "需要予測・稼働・宿泊制限",
+      "title_ja": "ホテルが見逃しやすい収益シグナルを日々の判断に生かす",
+      "summary_ja": "需要や予約ペースの変化を見落とさず、料金判断につなげる視点を紹介。日常業務の中で収益情報を確認する仕組みを考える記事。",
+      "source_name": "RoomPriceGenie",
+      "published_date": "2026-12-07",
+      "url": "https://roompricegenie.com/hotel-revenue-signals-hoteliers-miss/"
     }
   ]
 }
